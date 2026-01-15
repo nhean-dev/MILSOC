@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MILSOC</title>
+    <link rel="stylesheet" href="design.css">
+
+    <style>
+        body { font-family: sans-serif; line-height: 1.6; margin: 0; }
+        nav { background: #2c3e50; padding: 1rem; position: fixed; width: 100%; top: 0; }
+        nav a { color: white; margin-right: 20px; text-decoration: none; cursor: pointer; }
+        
+        .page-section { 
+            display: none; 
+            padding: 100px 50px; 
+            animation: fadeIn 0.5s; 
+        }
+
+        #home { display: block; }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+    </style>
+</head>
+
+<body>
+    <header class="top-header">
+        <div class="logo">
+          <img src="logo.svg"/>
+          <h1 class="logo-title">MIL Society Club</h1>
+        </div>
+
+        <div class="header-right">
+            <nav class="header-buttons">
+                <a onclick="showPage('home')" class="header-link">Home</a>
+                <a onclick="showPage('about')" class="header-link">About</a>
+                <a onclick="showPage('events')" class="header-link">Events</a>
+                <a onclick="showPage('join')" class="header-link join-btn">Join Us</a>
+            </nav>
+            <img src="profileicon.svg" class="profile-icon" alt="Profile">
+        </div>
+    </header>
+
+    <section id="home" class="page-section home">
+        <img src="main-bg.svg">
+        <div class="title1">
+            <h2 class="main-title1">VPHS:</h2>
+        </div>
+        <div class="title">
+            <h1 class="main-title">Media Information<br>Literacy Society<br>Club</h1>
+        </div>
+        <div class="subtitle">
+            <a href="javascript:void(0)" onclick="showPage('join')"  class="mil-btn">Join the Society</a>>
+        </div>
+    </section>
+
+    <section id="about" class="page-section">
+        <div class="content-container">
+            <h1 class="section-heading">About MIL Society</h1>
+            <p>We are the official media literacy organization of VPHS. Our goal is to promote critical thinking in the digital age.</p>
+        <div class="mil-grid">
+            <div class="mil-card">
+                <h3>Our Mission</h3>
+                <p>To bridge the gap between technology and literacy by teaching students how to access, evaluate, and create information effectively and ethically in various formats.</p>
+            </div>
+            <div class="mil-card">
+                <h3>Our Vision</h3>
+                <p>To equip the next generation of VPHS leaders with the essential media and information skills required to thrive in a globalized, information-driven society.</p>
+            </div>
+        </div>
+        <div class="content-container">
+            <h1 class="section-heading">Who are we?</h1>
+            
+            <div class="who-content"> <div class="who-text">
+                    <p>The VPHS Media and Information Literacy (MIL) Society is a dynamic organization consist of students passionate about the power of information. Founded on the principles of truth and transparency, we provide a space for students to develop the critical thinking skills necessary to analyze, evaluate, and create media. Whether we are debunking viral myths or learning how to produce ethical digital content, we are committed to making VPHS a more media-savvy community.</p>
+                </div>
+
+                <div class="who-image-box">
+                    <img src="who-are-we-img.svg" class="who-image" alt="MILSOC Officers">
+                </div>
+            </div> </div>
+        </div>
+        <div class="content-container">
+            <h1 class="section-heading">MIL Core Values</h1>
+            
+            <div class="mil-grid">
+                <div class="mil-card">
+                    <img src="critical-thinking-icon.svg" class="card-icon" alt="Critical Thinking">
+                    <h3>Critical Thinking</h3>
+                    <p>The ability to examine information and ask, "Is this true? Who benefits from this?"</p>
+                </div>
+                <div class="mil-card">
+                    <img src="responsibility-icon.svg" class="card-icon" alt="Responsibility">
+                    <h3>Responsibility</h3>
+                    <p>Being accountable for what you share and the content you create.</p>
+                </div>
+                <div class="mil-card">
+                    <img src="ethics-icon.svg" class="card-icon" alt="Ethics">
+                    <h3>Ethics</h3>
+                    <p>Respecting copyright, privacy, and avoiding the spread of hate speech or "fake news."</p>
+                </div>
+                <div class="mil-card">
+                    <img src="discernment-icon.svg" class="card-icon" alt="Discernment">
+                    <h3>Discernment</h3>
+                    <p>The skill to distinguish between fact, opinion, and propaganda.</p>
+                </div>
+                <div class="mil-card">
+                    <img src="empowerment-icon.svg" class="card-icon" alt="Empowerment">
+                    <h3>Empowerment</h3>
+                    <p>Using digital tools to participate in society and make your voice heard.</p>
+                </div>
+            </div>
+        </div>
+        
+    </section> 
+
+    <section id="events" class="page-section">
+        
+    <div class="content-container">   
+        <h1 class="section-heading">Upcoming Events</h1>
+
+        <div class="hero-event-card">
+            <div class="hero-image">
+                <img src="hero-image.svg" alt="Major Event">
+                <div class="category-tag">Major Events</div>
+            </div>
+            <div class="hero-info">
+                <span class="event-date">February 19-20, 2025</span>
+                <h2>Media Fair 2025</h2>
+                <p>Join us for our biggest event of the year! A full day of guest speakers, interactive workshops on AI ethics, and networking with industry professionals.</p>
+                <div class="hero-footer">
+                    <span><i class="<i class="fas fa-map-marker-alt"></i>VPHS Function Hall</span>
+                    <a href="#" class="mil-btn">Register Now!</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="events-subgrid">
+            <div class="small-event-card mil-card">
+                <div class="date-strip">Jan 25</div>
+                <h3>Fact-Check Workshop</h3>
+                <p>Hands-on session on verifying viral news.</p>
+                <a href="#">Learn More →</a>
+            </div>
+
+            <div class="small-event-card mil-card">
+                <div class="date-strip">Feb 10</div>
+                <h3>Digital Ethics Talk</h3>
+                <p>Discussion on privacy in the age of data.</p>
+                <a href="#">Learn More →</a>
+            </div>
+
+            <div class="small-event-card mil-card">
+                <div class="date-strip">Feb 28</div>
+                <h3>Photo Editing 101</h3>
+                <p>Basics of ethical image manipulation.</p>
+                <a href="#">Learn More →</a>
+            </div>
+        </div>
+
+        <h1 class="section-heading past-heading">Past Events</h1>
+        <p class="section-subtext">Take a look at what we've been up to recently.</p>
+
+        <div class="past-events-grid">
+            <div class="past-card">
+                <div class="past-img-overlay">
+                    <img src="orienation.jpg" alt="Past Orientation">
+                    <div class="completed-tag">Done</div>
+                </div>
+                <div class="past-info">
+                    <h4>MILSOC Orientation SY2425</h4>
+                    <span>August 2024</span>
+                </div>
+            </div>
+
+            <div class="past-card">
+                <div class="past-img-overlay">
+                    <img src="projecttabang.jpg" alt="Project Tabang">
+                    <div class="completed-tag">Done</div>
+                </div>
+                <div class="past-info">
+                    <h4>Project: Tabang</h4>
+                    <span>November 2024</span>
+                </div>
+            </div>
+
+            <div class="past-card">
+                <div class="past-img-overlay">
+                    <img src="egames.jpg" alt="E-games Tournament">
+                    <div class="completed-tag">Done</div>
+                </div>
+                <div class="past-info">
+                    <h4>E-games Tournament</h4>
+                    <span>January 2024</span>
+                </div>
+            </div>
+
+            <div class="past-card">
+                <div class="past-img-overlay">
+                    <img src="voter.jpg" alt="voters education">
+                    <div class="completed-tag">Done</div>
+                </div>
+                <div class="past-info">
+                    <h4>Voters Education 101</h4>
+                    <span>September 2024</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    </section>
+
+    <section id="join" class="page-section">
+        <div class="content-container">
+            <h1 class="section-heading">Join the MIL Society</h1>
+    
+        <div class="join-content">
+            <div class="join-info">
+                <h2>Ready to make a difference?</h2>
+                <p>Become part of a community dedicated to truth, transparency, and media mastery. Whether you're a writer, a tech enthusiast, or a critical thinker, there's a place for you here.</p>
+            
+                <ul class="perks-list">
+                    <li><i class="fas fa-check-circle"></i> Exclusive Media Workshops</li>
+                    <li><i class="fas fa-check-circle"></i> Collaborate on School Projects</li>
+                    <li><i class="fas fa-check-circle"></i> Certification of Membership</li>
+                </ul>
+            </div>
+
+            <div class="join-form-box mil-card">
+                <form id="membership-form">
+                    <div class="input-group">
+                        <label>Full Name</label>
+                        <input type="text" placeholder="Juan Dela Cruz" required>
+                    </div>
+                
+                    <div class="input-group">
+                        <label>Grade & Section</label>
+                        <input type="text" placeholder="Grade 11 - Einstein" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Email</label>
+                        <input type="text" placeholder="juandelacruz@gmail.com" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Why do you want to join?</label>
+                        <textarea placeholder="Tell us a little about your interest in MIL..."></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Send Application</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <div id="thankYouModal" class="modal-overlay">
+    <div class="modal-content"> <div style="font-size: 50px; color: #48bb78;">✔</div>
+        <h2>Success!</h2>
+        <p>Your application has been sent to the MILSOC team. We'll be in touch soon!</p>
+        <button onclick="closeModal()" class="mil-btn">Back to Home</button>
+    </div>
+</div>
+</div>
+
+    </section>
+
+
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+
+    window.showPage = function(pageId) {
+        const sections = document.querySelectorAll('.page-section');
+        sections.forEach(s => s.style.display = 'none');
+
+        const activeSection = document.getElementById(pageId);
+        if (activeSection) {
+            activeSection.style.display = (pageId === 'home') ? 'flex' : 'block';
+        }
+        window.scrollTo(0, 0);
+    };
+
+    const joinForm = document.getElementById('membership-form');
+    if (joinForm) {
+        joinForm.addEventListener('submit', function(event) {
+            event.preventDefault(); 
+            
+            const modal = document.getElementById('thankYouModal');
+            if (modal) {
+                modal.style.display = 'flex';
+            }
+            this.reset();
+        });
+    }
+});
+
+function closeModal() {
+    document.getElementById('thankYouModal').style.display = 'none';
+    showPage('home');
+}
+</script>
+
+</body>
+</html>
